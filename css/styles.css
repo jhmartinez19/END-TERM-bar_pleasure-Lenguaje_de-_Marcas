@@ -1,0 +1,85 @@
+:root {
+    --color-Fondo: #1C1614;
+    --color-Tarjetas: #2A211E;
+    --color-Principal: #7B1E3A;
+    --color-Texto: #F3E9DC;
+    --color-Detalles: #C89B5C;
+    --fuente-Títulos: "Fraunces", serif;
+    --fuente-Textos: "Figtree", sans-serif;
+    --espacio-pequeño: 0.5rem;
+    --espacio-mediano: 1rem;
+    --espacio-grande: 2rem;
+    --sombra: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--color-Fondo);
+    font-family: var(--fuente-Textos);
+    color: var(--color-Texto);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--fuente-Títulos);
+    color: var(--color-Texto);
+}
+
+.boton {
+    background-color: var(--color-Principal);
+    color: var(--color-Texto);
+    border: solid 2px var(--color-Detalles);
+    padding: var(--espacio-mediano) var(--espacio-grande);
+    cursor: pointer;
+    text-decoration: none;
+    border-radius: 10px;
+    display: inline-flex;
+    min-height: 3rem;
+}
+
+.boton:hover {
+    background-color: var(--color-Detalles);
+    color: var(--color-Fondo);
+}
+
+nav {
+    background-color: var(--color-Tarjetas);
+    padding: var(--espacio-mediano);
+    box-shadow: var(--sombra);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--espacio-mediano);
+}
+
+nav a {
+    color: var(--color-Texto);
+    text-decoration: none;
+    margin-right: var(--espacio-mediano);
+}
+
+nav a:hover {
+    color: var(--color-Detalles);
+}
+
+#portada {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../img/portada.jpeg');
+    background-size: cover;
+    background-position: center;
+    min-height: 45vh;
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-mediano);
+    align-items: center;
+    justify-content: center
+
+
+}
