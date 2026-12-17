@@ -7,6 +7,10 @@
     <link rel="stylesheet" href="css/styles.css">
     <link rel="icon" href="img/logotipo.png">
     <script src="js/main.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Fraunces:wght@600;700&display=swap"
+        rel="stylesheet">
     <title>Pleasure bar | Alcalá de Henares</title>
 </head>
 
@@ -31,203 +35,219 @@
             <a href="#reservas" class="boton">Reservar mesa</a>
 
         </section>
+        <div class="distribuidor">
+            <!-- ===== TERRAZA ===== -->
+            <aside class="barra-lateral">
+                <section id="terraza">
+                    <h2>Terraza hoy</h2>
+                    <p>Comprueba el tiempo que hace y disfruta de nuestra terraza al aire libre.</p>
+                    <p id="tiempo">Cargando información del tiempo...</p>
+                </section>
+            </aside>
 
-        <!-- ===== CARTA ===== -->
+            <div class="contenido-principal">
 
-        <section id="carta">
-            <h2>Nuestra Carta</h2>
+                <!-- ===== CARTA ===== -->
 
-            <label for="buscador">Buscar en la carta</label>
-            <input type="search" id="buscador" placeholder="Ej.: croquetas">
+                <section id="carta">
+                    <h2>Nuestra Carta</h2>
 
-            <details open>
-                <summary>
-                    <h3>Tapas</h3>
-                </summary>
-                <ul>
-                    <li class="producto">
-                        <img src="img/croquetas.jpeg" alt="Croquetas de jamón ibérico" width="200">
-                        <h4>Croquetas de jamón ibérico</h4>
-                        <p>Cremosas por dentro y crujientes por fuera</p>
-                        <p>6,50 €</p>
-                    </li>
-                    <li class="producto">
-                        <img src="img/patatas.jpeg" alt="Patatas bravas" width="200">
-                        <h4>Bravas Pleasure</h4>
-                        <p>Patatas crujientes estilo teja con salsa brava casera y alioli suave</p>
-                        <p>5,50 € </p>
-                    </li>
-                    <li class="producto">
-                        <img src="img/ensaladilla.jpeg" alt="Ensaladilla rusa" width="200">
-                        <h4>Ensaladilla rusa Pleasure</h4>
-                        <p>Ensaladilla clásica con un ligero toque de trufa</p>
-                        <p>7,00 €</p>
-                    </li>
-                    <li class="producto">
-                        <img src="img/tosta.jpeg" alt="Tosta de solomillito" width="200">
-                        <h4>Tosta de solomillito</h4>
-                        <p>Con queso Manchego, cebolla caramelizada y reducción de vino tinto</p>
-                        <p>12,00 €</p>
-                    </li>
-                </ul>
-            </details>
+                    <label for="buscador">Buscar en la carta</label>
+                    <input type="search" id="buscador" placeholder="Ej.: croquetas">
 
-            <details>
-                <summary>
-                    <h3>Platos principales</h3>
-                </summary>
-                <ul>
-                    <li class="producto">
-                        <img src="img/carrillera.jpeg" alt="Carrillera al vino tinto" width="200">
-                        <h4>Carrillera al vino tinto</h4>
-                        <p>Cocinada a fuego lento y con puré de patata</p>
-                        <p>18,00 €</p>
-                    </li>
-                    <li class="producto">
-                        <img src="img/pulpo.jpeg" alt="Pulpo a la brasa" width="200">
-                        <h4>Pulpo a la brasa</h4>
-                        <p>Con parmentier de patata y pimentón de la Vera</p>
-                        <p>21,70 €</p>
-                    </li>
-                    <li class="producto">
-                        <img src="img/arroz.jpeg" alt="Arroz de secreto" width="200">
-                        <h4>Arroz de secreto</h4>
-                        <p>Con boletus y alioli de trufa</p>
-                        <p>23,00€/p </p>
-                    </li>
-                </ul>
-            </details>
+                    <details open>
+                        <summary>
+                            <h3>Tapas</h3>
+                        </summary>
+                        <ul>
+                            <li class="producto">
+                                <img src="img/croquetas.jpeg" alt="Croquetas de jamón ibérico" width="200">
+                                <h4>Croquetas de jamón ibérico</h4>
+                                <p>Cremosas por dentro y crujientes por fuera</p>
+                                <p>6,50 €</p>
+                            </li>
+                            <li class="producto">
+                                <img src="img/patatas.jpeg" alt="Patatas bravas" width="200">
+                                <h4>Bravas Pleasure</h4>
+                                <p>Patatas crujientes estilo teja con salsa brava casera y alioli suave</p>
+                                <p>5,50 € </p>
+                            </li>
+                            <li class="producto">
+                                <img src="img/ensaladilla.jpeg" alt="Ensaladilla rusa" width="200">
+                                <h4>Ensaladilla rusa Pleasure</h4>
+                                <p>Ensaladilla clásica con un ligero toque de trufa</p>
+                                <p>7,00 €</p>
+                            </li>
+                            <li class="producto">
+                                <img src="img/tosta.jpeg" alt="Tosta de solomillito" width="200">
+                                <h4>Tosta de solomillito</h4>
+                                <p>Con queso Manchego, cebolla caramelizada y reducción de vino tinto</p>
+                                <p>12,00 €</p>
+                            </li>
+                        </ul>
+                    </details>
 
-            <details>
-                <summary>
-                    <h3>Postres</h3>
-                </summary>
-                <ul>
-                    <li class="producto">
-                        <img src="img/costrada.jpeg" alt="Costrada de Alcalá" width="200">
-                        <h4>Costrada de Alcalá</h4>
-                        <p>Hojaldre, crema, merengue y almendra</p>
-                        <p>5,00 €</p>
-                    </li>
-                    <li class="producto">
-                        <img src="img/torrija.jpeg" alt="Torrija caramelizada" width="200">
-                        <h4>Torrija caramelizada</h4>
-                        <p>Con helado de vainilla y nata</p>
-                        <p>7,00 €</p>
-                    </li>
-                    <li class="producto">
-                        <img src="img/coulant.jpeg" alt="Coulant de chocolate blanco" width="200">
-                        <h4>Coulant de chocolate blanco</h4>
-                        <p>Con helado de vainilla y salsa de chocolate caliente</p>
-                        <p>8,00 €</p>
-                    </li>
-                </ul>
-            </details>
+                    <details>
+                        <summary>
+                            <h3>Platos principales</h3>
+                        </summary>
+                        <ul>
+                            <li class="producto">
+                                <img src="img/carrillera.jpeg" alt="Carrillera al vino tinto" width="200">
+                                <h4>Carrillera al vino tinto</h4>
+                                <p>Cocinada a fuego lento y con puré de patata</p>
+                                <p>18,00 €</p>
+                            </li>
+                            <li class="producto">
+                                <img src="img/pulpo.jpeg" alt="Pulpo a la brasa" width="200">
+                                <h4>Pulpo a la brasa</h4>
+                                <p>Con parmentier de patata y pimentón de la Vera</p>
+                                <p>21,70 €</p>
+                            </li>
+                            <li class="producto">
+                                <img src="img/arroz.jpeg" alt="Arroz de secreto" width="200">
+                                <h4>Arroz de secreto</h4>
+                                <p>Con boletus y alioli de trufa</p>
+                                <p>23,00€/p </p>
+                            </li>
+                        </ul>
+                    </details>
 
-            <details>
-                <summary>
-                    <h3>Bebidas</h3>
-                </summary>
-                <ul>
-                    <li class="producto">
-                        <h4>Copa de vino</h4>
-                        <p>Vino tinto, blanco o rosado</p>
-                        <p>3,50 €</p>
-                    </li>
-                    <li class="producto">
-                        <h4>Cerveza premium</h4>
-                        <p>Botella de 33cl</p>
-                        <p>4,50 €</p>
-                    </li>
-                    <li class="producto">
-                        <h4>Cócteles</h4>
-                        <p>Mojito, Piña Colada, Margarita y más</p>
-                        <p>8,00 €</p>
-                    </li>
-                </ul>
-            </details>
-        </section>
+                    <details>
+                        <summary>
+                            <h3>Postres</h3>
+                        </summary>
+                        <ul>
+                            <li class="producto">
+                                <img src="img/costrada.jpeg" alt="Costrada de Alcalá" width="200">
+                                <h4>Costrada de Alcalá</h4>
+                                <p>Hojaldre, crema, merengue y almendra</p>
+                                <p>5,00 €</p>
+                            </li>
+                            <li class="producto">
+                                <img src="img/torrija.jpeg" alt="Torrija caramelizada" width="200">
+                                <h4>Torrija caramelizada</h4>
+                                <p>Con helado de vainilla y nata</p>
+                                <p>7,00 €</p>
+                            </li>
+                            <li class="producto">
+                                <img src="img/coulant.jpeg" alt="Coulant de chocolate blanco" width="200">
+                                <h4>Coulant de chocolate blanco</h4>
+                                <p>Con helado de vainilla y salsa de chocolate caliente</p>
+                                <p>8,00 €</p>
+                            </li>
+                        </ul>
+                    </details>
 
-        <!-- ===== RESERVAS ===== -->
+                    <details>
+                        <summary>
+                            <h3>Bebidas</h3>
+                        </summary>
+                        <ul>
+                            <li class="producto">
+                                <h4>Copa de vino</h4>
+                                <p>Vino tinto, blanco o rosado</p>
+                                <p>3,50 €</p>
+                            </li>
+                            <li class="producto">
+                                <h4>Cerveza premium</h4>
+                                <p>Botella de 33cl</p>
+                                <p>4,50 €</p>
+                            </li>
+                            <li class="producto">
+                                <h4>Cócteles</h4>
+                                <p>Mojito, Piña Colada, Margarita y más</p>
+                                <p>8,00 €</p>
+                            </li>
+                        </ul>
+                    </details>
+                </section>
 
-        <section id="reservas">
-            <h2>Reservas</h2>
-            <form>
-                <label for="nombre">Nombre</label>
-                <input type="text" id="nombre" name="nombre" required>
+                <!-- ===== RESERVAS ===== -->
 
-                <label for="fecha">Fecha de la reserva</label>
-                <input type="date" id="fecha" name="fecha" required>
+                <section id="reservas">
+                    <h2>Reservas</h2>
+                    <form>
 
-                <label for="hora">Hora de la reserva</label>
-                <input type="time" id="hora" name="hora" required>
+                        <div class="orden">
+                            <label for="nombre">Nombre</label>
+                            <input type="text" id="nombre" name="nombre" required>
 
-                <label for="personas">Número de personas</label>
-                <input type="number" id="personas" name="personas" min="1" max="10" required>
-                <label for="zona">Zona</label>
-                <select id="zona" name="Zona">
-                    <option value="">Sin preferencias</option>
-                    <option value="zona1">Interior</option>
-                    <option value="zona2">Terraza</option>
+                            <label for="fecha">Fecha de la reserva</label>
+                            <input type="date" id="fecha" name="fecha" required>
+                        </div>
 
-                </select>
+                        <div class="orden">
+                            <label for="hora">Hora de la reserva</label>
+                            <input type="time" id="hora" name="hora" required>
 
-                <button type="submit">Reservar</button>
-                <p class="demostracion"><em>Demostracion de reserva, no se guardan los datos</em></p>
 
-            </form>
-        </section>
+                            <label for="personas">Número de personas</label>
+                            <input type="number" id="personas" name="personas" min="1" max="10" required>
+                        </div>
+                        <div class="orden">
+                            <label for="zona">Zona</label>
+                            <select id="zona" name="Zona">
+                                <option value="">Sin preferencias</option>
+                                <option value="zona1">Interior</option>
+                                <option value="zona2">Terraza</option>
+                            </select>
+                        </div>
 
-        <!-- ===== TERRAZA ===== -->
 
-        <section id="terraza">
-            <h2>Terraza hoy</h2>
-            <p>Comprueba el tiempo que hace y disfruta de nuestra terraza al aire libre.</p>
-            <p id="tiempo">Cargando información del tiempo...</p>
-        </section>
+                        <button class="boton" type="submit">Reservar</button>
+                        <p class="demostracion"><em>Demostracion de reserva, no se guardan los datos</em></p>
 
-        <!-- ===== QUIÉNES SOMOS ===== -->
-        <section id="quienes-somos">
-            <h2>Quiénes somos</h2>
-            <p>Los integrantes del equipo de Bar Pleasure somos un grupo de profesionales apasionados por la gastronomía
-                y el servicio al cliente. Nuestro objetivo es ofrecer una experiencia única en Alcalá de Henares,
-                combinando tradición e innovación en cada plato</p>
-            <p>Ven a visitarnos y descubre por qué somos el lugar favorito para disfrutar de buena comida y bebida en un
-                ambiente acogedor.</p>
-        </section>
+                    </form>
+                </section>
 
-        <!-- ===== CONTACTO ===== -->
+                <!-- ===== QUIÉNES SOMOS ===== -->
+                <section id="quienes-somos">
+                    <h2>Quiénes somos</h2>
+                    <p>Los integrantes del equipo de Bar Pleasure somos un grupo de profesionales apasionados por la
+                        gastronomía
+                        y el servicio al cliente. Nuestro objetivo es ofrecer una experiencia única en Alcalá de
+                        Henares,
+                        combinando tradición e innovación en cada plato</p>
+                    <p>Ven a visitarnos y descubre por qué somos el lugar favorito para disfrutar de buena comida y
+                        bebida en un
+                        ambiente acogedor.</p>
+                </section>
 
-        <section id="contacto">
-            <h2>Contacto</h2>
-            <p>Dirección: Calle Mayor, 123, Alcalá de Henares, Madrid</p>
-            <p>Teléfono: +34 912 345 678</p>
-            <p>Email: pleasurebar@email.com</p>
-            <table>
-                <caption>Horario de apertura</caption>
-                <thead>
-                    <tr>
-                        <th>Día</th>
-                        <th>Horario</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Martes a Viernes</td>
-                        <td>17:00 - 23:00</td>
-                    </tr>
-                    <tr>
-                        <td>Sábado</td>
-                        <td>16:00 - 24:00</td>
-                    </tr>
-                    <tr>
-                        <td>Domingo</td>
-                        <td>16:00 - 22:00</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
-        <p class="demostracion"><em>Todos los datos son ficticios</em></p>
+                <!-- ===== CONTACTO ===== -->
+
+                <section id="contacto">
+                    <h2>Contacto</h2>
+                    <p>Dirección: Calle Mayor, 123, Alcalá de Henares, Madrid</p>
+                    <p>Teléfono: +34 912 345 678</p>
+                    <p>Email: pleasurebar@email.com</p>
+                    <table>
+                        <caption>Horario de apertura</caption>
+                        <thead>
+                            <tr>
+                                <th>Día</th>
+                                <th>Horario</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Martes a Viernes</td>
+                                <td>17:00 - 23:00</td>
+                            </tr>
+                            <tr>
+                                <td>Sábado</td>
+                                <td>16:00 - 24:00</td>
+                            </tr>
+                            <tr>
+                                <td>Domingo</td>
+                                <td>16:00 - 22:00</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+                <p class="demostracion"><em>Todos los datos son ficticios</em></p>
+            </div>
+        </div>
     </main>
 
     <footer>

@@ -1,3 +1,5 @@
+/* ===== ROOT ===== */
+
 :root {
     --color-Fondo: #1C1614;
     --color-Tarjetas: #2A211E;
@@ -18,19 +20,26 @@
     box-sizing: border-box;
 }
 
-body {
-    background-color: var(--color-Fondo);
-    font-family: var(--fuente-Textos);
-    color: var(--color-Texto);
-    line-height: 1.6;
-}
-
 h1,
 h2,
 h3,
 h4 {
     font-family: var(--fuente-Títulos);
     color: var(--color-Texto);
+}
+
+/* ===== ENCABEZADO ===== */
+
+header h1 {
+    display: flex;
+    align-items: center;
+}
+
+body {
+    background-color: var(--color-Fondo);
+    font-family: var(--fuente-Textos);
+    color: var(--color-Texto);
+    line-height: 1.6;
 }
 
 .boton {
@@ -70,6 +79,8 @@ nav a:hover {
     color: var(--color-Detalles);
 }
 
+/* ===== PORTADA ===== */
+
 #portada {
     background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../img/portada.jpeg');
     background-size: cover;
@@ -79,7 +90,191 @@ nav a:hover {
     flex-direction: column;
     gap: var(--espacio-mediano);
     align-items: center;
-    justify-content: center
+    justify-content: center;
+    border-radius: 0;
+    margin: 0;
 
 
+}
+
+/* ===== CARTA ===== */
+
+section {
+    background-color: var(--color-Fondo);
+    padding: var(--espacio-grande);
+    margin: var(--espacio-mediano);
+    border-radius: 10px;
+    box-shadow: var(--sombra);
+}
+
+details {
+    background-color: var(--color-Tarjetas);
+    padding: var(--espacio-mediano);
+    margin: var(--espacio-mediano) 0;
+    border-radius: 10px;
+    box-shadow: var(--sombra);
+    cursor: pointer;
+    min-height: 3rem;
+
+}
+
+summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 3rem;
+    cursor: pointer;
+}
+
+summary::after {
+    content: "+";
+}
+
+details[open] summary::after {
+    content: "−";
+}
+
+
+
+#carta ul {
+    list-style-type: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    padding: var(--espacio-mediano);
+    gap: var(--espacio-pequeño);
+
+}
+
+/* ===== RESERVAS ===== */
+
+form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+    gap: var(--espacio-mediano);
+    align-items: start;
+
+}
+
+input,
+select {
+    min-height: 3rem;
+    padding: 0 1rem;
+    border: 2px solid gray;
+    border-radius: 10px;
+    font: inherit;
+}
+
+input:focus {
+    border-color: blue;
+}
+
+input:user-invalid {
+    border-color: red;
+}
+
+div.orden {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-pequeño);
+}
+
+form button {
+    grid-column: 1 / -1;
+    justify-self: start;
+    width: auto;
+    padding: 0 var(--espacio-grande);
+    height: 3rem;
+    border-radius: 10px;
+    color: var(--color-Texto);
+    background: var(--color-Principal);
+    text-align: center;
+}
+
+.demostracion {
+    grid-column: 1 / -1;
+    font-size: 0.8rem;
+    color: var(--color-Detalles);
+}
+
+/* ===== QUIENES SOMOS ===== */
+
+#quienes-somos {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-mediano);
+}
+
+/* ===== CONTACTO ===== */
+
+#contacto {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-mediano);
+
+}
+
+#contacto table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--color-Tarjetas);
+
+}
+
+#contacto caption {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: var(--espacio-mediano);
+}
+
+#contacto thead {
+    background-color: var(--color-Principal);
+    text-align: center;
+}
+
+#contacto th,
+#contacto td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--color-Detalles);
+
+}
+
+#contacto tbody tr:hover {
+    background-color: var(--color-Detalles);
+    color: var(--color-Fondo);
+}
+
+/* ===== ESTILO ESCRITORIO ===== */
+@media (min-width: 60rem) {
+    .distribuidor {
+        display: grid;
+        grid-template-columns: 1fr 25rem;
+    }
+
+    .barra-lateral {
+        order: 2;
+        position: sticky;
+        top: 0;
+        align-self: start;
+    }
+
+
+}
+
+.distribuidor {
+    max-width: 120rem;
+    margin: 0 auto;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: var(--color-Tarjetas);
+    padding: var(--espacio-mediano);
+    text-align: center;
+    box-shadow: var(--sombra);
+    margin-top: var(--espacio-grande);
+}
+
+footer a {
+    color: var(--color-Detalles);
 }
