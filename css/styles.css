@@ -6,6 +6,7 @@
     --color-Principal: #7B1E3A;
     --color-Texto: #F3E9DC;
     --color-Detalles: #C89B5C;
+    --color-Texto-Claro: #F3E9DC;
     --fuente-Títulos: "Fraunces", serif;
     --fuente-Textos: "Figtree", sans-serif;
     --espacio-pequeño: 0.5rem;
@@ -35,6 +36,13 @@ header h1 {
     align-items: center;
 }
 
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
 body {
     background-color: var(--color-Fondo);
     font-family: var(--fuente-Textos);
@@ -42,9 +50,16 @@ body {
     line-height: 1.6;
 }
 
+body.modo-claro {
+    --color-Fondo: #FAF5EF;
+    --color-Tarjetas: #F0E6DA;
+    --color-Texto: #2A211E;
+    --color-Detalles: #8A5A1F;
+}
+
 .boton {
     background-color: var(--color-Principal);
-    color: var(--color-Texto);
+    color: var(--color-Texto-Claro);
     border: solid 2px var(--color-Detalles);
     padding: var(--espacio-mediano) var(--espacio-grande);
     cursor: pointer;
@@ -67,6 +82,7 @@ nav {
     flex-wrap: wrap;
     justify-content: center;
     gap: var(--espacio-mediano);
+    width: 100%;
 }
 
 nav a {
@@ -77,6 +93,12 @@ nav a {
 
 nav a:hover {
     color: var(--color-Detalles);
+}
+
+.botones {
+    display: flex;
+    gap: var(--espacio-mediano);
+    margin: var(--espacio-mediano);
 }
 
 /* ===== PORTADA ===== */
@@ -95,6 +117,11 @@ nav a:hover {
     margin: 0;
 
 
+}
+
+#portada,
+#portada h1 {
+    color: var(--color-Texto-Claro);
 }
 
 /* ===== CARTA ===== */
@@ -185,7 +212,7 @@ form button {
     padding: 0 var(--espacio-grande);
     height: 3rem;
     border-radius: 10px;
-    color: var(--color-Texto);
+    color: var(--color-Texto-Claro);
     background: var(--color-Principal);
     text-align: center;
 }
@@ -229,6 +256,7 @@ form button {
 #contacto thead {
     background-color: var(--color-Principal);
     text-align: center;
+    color: var(--color-Texto-Claro);
 }
 
 #contacto th,
@@ -277,4 +305,24 @@ footer {
 
 footer a {
     color: var(--color-Detalles);
+}
+
+
+/* ===== AÑADIDOS PARA CORRECTO FUNCIONAMIENTO JAVASCRIPT */
+
+.oculto {
+    display: none;
+}
+
+nav a.activo {
+    color: var(--color-Detalles);
+    border-bottom: 2px solid var(--color-Detalles);
+}
+
+#mensaje {
+    grid-column: 1 / -1;
+}
+
+#tiempo {
+    white-space: pre-line;
 }
